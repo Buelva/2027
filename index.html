@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro 2027 ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+    <canvas id="fireworks"></canvas>
+
+    <header class="top-bar">
+        <span class="brand">NOSOTROS · 2027</span>
+        <div class="live-time">
+            <span class="live-dot"></span>
+            <span id="reloj">00:00:00</span>
+            <small>HORA DE COLOMBIA</small>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PANTALLA 1: BIENVENIDA -->
+        <section id="inicio" class="screen active">
+            <div class="eyebrow">UNA NUEVA HISTORIA ESTÁ POR COMENZAR</div>
+
+            <h1>
+                Nuestro último<br>
+                capítulo del <span>2026</span>
+            </h1>
+
+            <p class="intro">
+                Antes de que el reloj marque las doce,
+                quiero detener el tiempo un momento y
+                recordarte lo mucho que significas para mí.
+            </p>
+
+            <div class="heart">♥</div>
+
+            <p class="small-message">
+                Para ti, mi esposo. Con todo mi amor.
+            </p>
+
+            <button class="main-button" onclick="goTo('historia')">
+                COMENZAR NUESTRO RECUERDO
+                <span>→</span>
+            </button>
+        </section>
+
+
+        <!-- PANTALLA 2: HISTORIA -->
+        <section id="historia" class="screen">
+            <div class="eyebrow">DESDE EL 5 DE MAYO DE 2026</div>
+
+            <h2>Todo lo que hemos vivido...</h2>
+
+            <div class="story-card">
+                <span class="story-number">01</span>
+                <h3>Un año que nos cambió</h3>
+                <p>
+                    Desde aquel 5 de mayo comenzó una etapa
+                    que nos ha dejado recuerdos, aprendizajes
+                    y muchísimas razones para seguir eligiéndonos.
+                    Lo que hemos construido no se resume en una
+                    fecha: está en cada momento que compartimos,
+                    en cada conversación y en cada pequeño detalle.
+                </p>
+            </div>
+
+            <div class="story-card">
+                <span class="story-number">02</span>
+                <h3>No todo fue perfecto</h3>
+                <p>
+                    También tuvimos peleas, diferencias, días
+                    complicados y momentos en los que quizá
+                    no supimos entendernos. Hubo situaciones
+                    que nos hicieron enojar y otras que nos
+                    pusieron a prueba. No quiero borrar esa
+                    parte de nuestra historia, porque también
+                    nos recuerda que somos dos personas
+                    aprendiendo a construir algo juntos.
+                </p>
+            </div>
+
+            <div class="story-card">
+                <span class="story-number">03</span>
+                <h3>Y aun así, seguimos aquí</h3>
+                <p>
+                    Hemos tenido que aprender a escucharnos,
+                    a tener paciencia y a reconocer cuando
+                    nos equivocamos. Sé que todavía tenemos
+                    muchas cosas por mejorar, pero quiero
+                    seguir creciendo contigo y demostrarte
+                    con hechos lo importante que eres para mí.
+                </p>
+            </div>
+
+            <button class="main-button" onclick="goTo('mensaje')">
+                CONTINUAR
+                <span>→</span>
+            </button>
+        </section>
+
+
+        <!-- PANTALLA 3: MENSAJE -->
+        <section id="mensaje" class="screen">
+            <div class="eyebrow">ALGO QUE QUIERO QUE SEPAS</div>
+
+            <h2>Mi persona favorita.</h2>
+
+            <div class="letter-card">
+                <p>
+                    Mi amor, quiero que sepas que me siento
+                    muy orgullosa de ti. De la persona que eres,
+                    de tus esfuerzos, de tus ganas de salir
+                    adelante y de todo lo que haces, incluso
+                    cuando las cosas no son fáciles.
+                </p>
+
+                <p>
+                    Gracias por permitirme compartir tu vida,
+                    por cada momento bonito, por las risas,
+                    por tus ocurrencias y también por enseñarme
+                    que amar implica aprender, comprender y
+                    tener disposición para mejorar.
+                </p>
+
+                <p>
+                    Sé que no soy perfecta. A veces puedo
+                    olvidarme de cosas, equivocarme o no
+                    expresar de la mejor manera lo que siento.
+                    Pero quiero que sepas que estoy dando
+                    todo de mí, porque esto que tenemos
+                    me importa y porque quiero ser una
+                    compañera que te haga bien.
+                </p>
+
+                <p>
+                    No espero que el próximo año sea perfecto.
+                    Quiero que sea un año en el que podamos
+                    cumplir metas, apoyarnos, reír muchísimo,
+                    resolver lo que nos cueste y celebrar
+                    cada pequeño logro.
+                </p>
+
+                <p class="signature">
+                    Te amo, mi esposo. ❤️
+                </p>
+            </div>
+
+            <button class="main-button" onclick="goTo('cuenta')">
+                VAMOS A RECIBIR EL 2027
+                <span>→</span>
+            </button>
+        </section>
+
+
+        <!-- PANTALLA 4: CUENTA REGRESIVA -->
+        <section id="cuenta" class="screen countdown-screen">
+            <div class="eyebrow">COLOMBIA · 31 DE DICIEMBRE DE 2026</div>
+
+            <h2>Un nuevo comienzo nos espera</h2>
+
+            <p class="countdown-subtitle">
+                Cada segundo nos acerca a un nuevo año juntos.
+            </p>
+
+            <div class="countdown">
+                <div class="time-box">
+                    <strong id="dias">00</strong>
+                    <span>DÍAS</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="horas">00</strong>
+                    <span>HORAS</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="minutos">00</strong>
+                    <span>MINUTOS</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="segundos">00</strong>
+                    <span>SEGUNDOS</span>
+                </div>
+            </div>
+
+            <div class="midnight-message">
+                <span>CUANDO EL RELOJ MARQUE LAS 12...</span>
+                <p>Que comience nuestro 2027. ✨</p>
+            </div>
+
+            <button id="musicButton" class="music-button" onclick="toggleMusic()">
+                ♫ ACTIVAR MÚSICA
+            </button>
+
+            <audio id="music" loop>
+                <source src="musica.mp3" type="audio/mpeg">
+            </audio>
+        </section>
+
+
+        <!-- PANTALLA 5: AÑO NUEVO -->
+        <section id="celebracion" class="screen celebration-screen">
+            <div class="eyebrow">¡LO LOGRAMOS!</div>
+
+            <h1 class="new-year-title">
+                FELIZ<br>
+                <span>2027</span>
+            </h1>
+
+            <div class="celebration-heart">♥</div>
+
+            <h2>¡Feliz Año Nuevo, mi esposo!</h2>
+
+            <div class="final-letter">
+                <p>
+                    Mi amor, ya estamos en un nuevo año.
+                    Y si hay algo que quiero llevar conmigo
+                    a esta nueva etapa, eres tú y todo lo
+                    que todavía nos falta por vivir.
+                </p>
+
+                <p>
+                    Deseo que este 2027 te traiga oportunidades,
+                    tranquilidad, salud, alegrías y muchos
+                    motivos para sentirte orgulloso de ti mismo.
+                    Quiero verte alcanzar tus metas y estar
+                    a tu lado celebrando cada una de ellas.
+                </p>
+
+                <p>
+                    Ojalá este año nos encuentre más unidos,
+                    más pacientes, más fuertes y con muchas
+                    experiencias bonitas para guardar en
+                    nuestra historia.
+                </p>
+
+                <p>
+                    Gracias por ser parte de mi vida.
+                    Te amo muchísimo, papi. Que este sea
+                    un año hermoso para los dos.
+                </p>
+
+                <p class="signature">
+                    Por nosotros y por todo lo que viene. ❤️
+                </p>
+            </div>
+
+            <div class="final-year">2027 · NUESTRO NUEVO CAPÍTULO</div>
+        </section>
+
+    </main>
+
+    <footer>
+        HECHO CON AMOR · PARA NOSOTROS DOS · 2027
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

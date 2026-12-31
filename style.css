@@ -1,0 +1,416 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --wine: #8e1838;
+    --red: #d52b50;
+    --gold: #d9b777;
+    --cream: #f7e9e8;
+    --background: #090609;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.background-glow {
+    position: fixed;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(142, 24, 56, 0.2), transparent 70%);
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.top-bar {
+    width: 100%;
+    padding: 24px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.brand {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.live-time {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.live-time small {
+    color: #9e8e96;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.live-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #55d58a;
+    box-shadow: 0 0 10px #55d58a;
+}
+
+main {
+    min-height: 78vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.screen {
+    display: none;
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    animation: appear 0.8s ease;
+}
+
+.screen.active {
+    display: flex;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+}
+
+h1 {
+    font-size: clamp(50px, 9vw, 100px);
+    line-height: 0.95;
+    color: #fff4f0;
+}
+
+h1 span,
+.new-year-title span {
+    color: var(--red);
+    text-shadow: 0 0 35px rgba(213, 43, 80, 0.35);
+}
+
+h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 25px;
+    color: #fff4f0;
+}
+
+.intro {
+    max-width: 520px;
+    line-height: 1.9;
+    font-size: 14px;
+    color: #c7b7bd;
+    margin-top: 25px;
+}
+
+.heart {
+    color: var(--red);
+    font-size: 35px;
+    margin: 30px 0 15px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.small-message {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    background: linear-gradient(135deg, #8e1838, #bd284a);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    padding: 17px 25px;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(142, 24, 56, 0.2);
+}
+
+.main-button span {
+    margin-left: 15px;
+    font-size: 16px;
+}
+
+.main-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(213, 43, 80, 0.3);
+}
+
+.story-card,
+.letter-card,
+.final-letter {
+    width: 100%;
+    max-width: 680px;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(217, 183, 119, 0.2);
+    padding: 28px;
+    margin-bottom: 16px;
+    border-radius: 5px;
+    backdrop-filter: blur(10px);
+}
+
+.story-number {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.story-card h3 {
+    font-size: 29px;
+    margin: 10px 0;
+    color: #fff;
+}
+
+.story-card p,
+.letter-card p,
+.final-letter p {
+    color: #cbbdc2;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.letter-card p,
+.final-letter p {
+    margin-bottom: 18px;
+}
+
+.signature {
+    color: var(--gold) !important;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px !important;
+    font-style: italic;
+    margin-top: 25px;
+    margin-bottom: 0 !important;
+}
+
+.letter-card {
+    margin-bottom: 30px;
+}
+
+.countdown-screen {
+    max-width: 900px;
+}
+
+.countdown-subtitle {
+    color: #bcaeb4;
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.time-box {
+    width: 135px;
+    height: 130px;
+    border: 1px solid rgba(217, 183, 119, 0.35);
+    background: rgba(255, 255, 255, 0.035);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.time-box strong {
+    color: #fff;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    font-weight: 500;
+}
+
+.time-box span {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.midnight-message {
+    margin-bottom: 30px;
+}
+
+.midnight-message span {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+.midnight-message p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.music-button {
+    background: transparent;
+    border: 1px solid rgba(217, 183, 119, 0.4);
+    color: var(--gold);
+    padding: 13px 20px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.celebration-screen {
+    max-width: 800px;
+}
+
+.new-year-title {
+    font-size: clamp(75px, 15vw, 150px);
+    line-height: 0.8;
+    font-weight: 700;
+}
+
+.celebration-heart {
+    color: var(--red);
+    font-size: 35px;
+    margin: 30px 0;
+    animation: heartbeat 1.2s infinite;
+}
+
+.celebration-screen h2 {
+    font-size: clamp(30px, 5vw, 48px);
+}
+
+.final-letter {
+    margin-top: 10px;
+}
+
+.final-year {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-top: 25px;
+}
+
+footer {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 25px 10px;
+    color: #786a70;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 600px) {
+    .top-bar {
+        padding: 20px 5%;
+        align-items: flex-start;
+    }
+
+    .brand {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .live-time {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        max-width: 150px;
+        font-size: 11px;
+    }
+
+    .live-time small {
+        width: 100%;
+        text-align: right;
+    }
+
+    main {
+        padding: 35px 17px 50px;
+    }
+
+    .story-card,
+    .letter-card,
+    .final-letter {
+        padding: 20px;
+    }
+
+    .time-box {
+        width: 43%;
+        height: 110px;
+    }
+
+    .time-box strong {
+        font-size: 45px;
+    }
+
+    .eyebrow {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+}
